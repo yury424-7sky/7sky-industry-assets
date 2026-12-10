@@ -1,0 +1,1 @@
+# 7sky-industry-assets
